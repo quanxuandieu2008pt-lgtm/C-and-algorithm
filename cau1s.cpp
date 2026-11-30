@@ -31,5 +31,7 @@ int main(){
 
  Try(0);
  cout<<kq<<" "<<pkq;
+ cout<<endl;
+ cout<<"tôi commit lại code của tôi";
 return 0;
 }
