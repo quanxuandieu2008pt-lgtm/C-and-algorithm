@@ -33,5 +33,8 @@ int main(){
  cout<<kq<<" "<<pkq;
  cout<<endl;
  cout<<"tôi commit lại code của tôi";
+  cout<<"tôi commit lại code của tôi";
+   cout<<"tôi commit lại code của tôi";
+    cout<<"tôi commit lại code của tôi";
 return 0;
 }
